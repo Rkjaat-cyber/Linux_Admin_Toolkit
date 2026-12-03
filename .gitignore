@@ -1,4 +1,6 @@
 backups/*.tar.gz
 restored/*
 logs/*.log
+logs/archived/
 reports/*.txt
+sample_data/temp_demo/
