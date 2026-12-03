@@ -1,0 +1,9 @@
+2026-12-01 10:00:00 INFO System started
+2026-12-01 10:05:00 WARNING Low disk space on /dev/sda1
+2026-12-01 10:10:00 ERROR Failed to connect to database
+2026-12-01 10:15:00 INFO User login successful
+2026-12-01 10:20:00 WARNING CPU usage high
+2026-12-01 10:25:00 ERROR Disk read failure
+2026-12-01 10:30:00 INFO Backup completed
+2026-12-01 10:35:00 error lowercase error test
+2026-12-01 10:40:00 Warning mixed case warning test
